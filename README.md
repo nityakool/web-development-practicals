@@ -1,16 +1,86 @@
-# React + Vite
+# Web Development Practicals
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  **A Collection of Web Development Projects**
+  
+  B.Tech CSE – Data Science  
+  JSS University, Noida
+</p>
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About the Repository
 
-## React Compiler
+This repository contains a collection of web development practicals created to explore and implement fundamental and advanced web technologies.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Each experiment focuses on a different concept, including frontend development, JavaScript programming, responsive design, React, REST APIs and version control.
 
-## Expanding the ESLint configuration
+## Experiments
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| No. | Experiment | Technologies |
+|---|---|---|
+| 01 | Git and GitHub | Git, GitHub |
+| 02 | Personal Portfolio Website | HTML, CSS |
+| 03 | To-Do List Application | HTML, CSS, JavaScript |
+| 04 | SEO and Accessibility | HTML, CSS |
+| 05 | Weather Application | HTML, CSS, JavaScript, Fetch API |
+| 06 | Responsive Blog Website | HTML, CSS, Bootstrap |
+| 07 | React Notes Manager | React, JavaScript, CSS |
+| 08 | Book Management REST API | Node.js, Express.js |
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+- React.js
+- Node.js
+- Express.js
+- Git and GitHub
+- Visual Studio Code
+
+## Project Structure
+
+```text
+web-development-practicals/
+│
+├── Experiment-01-GitHub/
+├── Experiment-02-Portfolio/
+├── Experiment-03-Todo-List/
+├── Experiment-04-SEO/
+├── Experiment-05-Weather-App/
+├── Experiment-06-Bootstrap-Blog/
+├── Experiment-07-React-Notes/
+├── Experiment-08-Book-API/
+│
+├── .gitignore
+├── index.html
+└── README.md
+```
+
+## Running the Projects
+
+Each experiment is stored in its own folder.
+
+- HTML, CSS and JavaScript projects can be opened using a web browser.
+- React Notes Manager can be started using `npm run dev` inside its project folder.
+- Book Management API can be started using `node server.js` inside its project folder.
+
+## Learning Objectives
+
+- Understand the fundamentals of web development.
+- Build responsive and interactive web applications.
+- Work with JavaScript and modern frontend frameworks.
+- Understand REST API development using Node.js and Express.js.
+- Learn version control and project management using Git and GitHub.
+
+## Author
+
+**Nitya Koolwal**  
+B.Tech CSE – Data Science (CSDS-2; 2026-27)
+JSS University, Noida
+
+---
+
+*Developed as part of the Web Development Practical coursework.*
