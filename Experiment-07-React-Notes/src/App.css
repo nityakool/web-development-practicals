@@ -1,0 +1,114 @@
+
+.app {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #5546a5;
+    font-size: 36px;
+}
+
+header p {
+    color: #666;
+}
+
+.note-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    padding: 10px 16px;
+    background: #6554c0;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #493a9b;
+}
+
+.search {
+    margin: 25px 0;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.notes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.note-card {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    overflow-wrap: anywhere;
+}
+
+.note-card h3 {
+    color: #5546a5;
+    margin-bottom: 10px;
+}
+
+.note-card p {
+    color: #555;
+    white-space: pre-wrap;
+    margin-bottom: 15px;
+}
+
+.note-card button {
+    background: #dc3545;
+}
+
+.note-card button:hover {
+    background: #b02a37;
+}
+
+.empty {
+    color: #777;
+}
+
+@media (max-width: 600px) {
+    .app {
+        margin: 15px auto;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+}
